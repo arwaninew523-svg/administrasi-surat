@@ -2,3 +2,10 @@
 @tailwind components;
 @tailwind utilities; */
 @import "tailwindcss";
+
+@theme {
+  /* Jika kamu ingin menambah warna custom, di sini tempatnya */
+}
+
+/* Beritahu Tailwind v4 untuk menggunakan class .dark sebagai pemicu */
+@variant dark (&:where(.dark, .dark *));

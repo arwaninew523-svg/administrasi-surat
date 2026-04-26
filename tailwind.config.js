@@ -1,12 +1,14 @@
 import defaultTheme from 'tailwindcss/defaultTheme';
 import forms from '@tailwindcss/forms';
 
+/** @type {import('tailwindcss').Config} */
 export default {
   darkMode: 'class', // penting!
+        // darkMode: 'selector',
   content: [
     "./resources/**/*.blade.php",
     "./resources/**/*.js",
-    "./resources/**/*.vue",
+    "./resources/js/**/*.vue",
   ],
 
     theme: {

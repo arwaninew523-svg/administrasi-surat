@@ -10,8 +10,8 @@ import { Link } from '@inertiajs/vue3';
         <div>
             <!-- <Link href="/"> -->
                 <!-- <ApplicationLogo class="h-20 w-20 fill-current text-gray-500" /> -->
-            <img src="galery/logo/logo perpus.png" alt="Logo" width="80" >
-
+            <img src="Galery/Logo/logo perpus.png" alt="Logo" width="80" >
+/home/it/administrasi-surat/public/Galery/Logo/logo perpus.png
                  
             <!-- </Link> -->
         </div>

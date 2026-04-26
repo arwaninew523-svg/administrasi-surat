@@ -28,6 +28,7 @@ const goToArchive = (categoryName) => {
     const params = categoryName === 'Total Arsip' ? {} : { search: categoryName };
     router.get('/administrasi/surat-keluar', params);
 };
+
 </script>
 
 <template>
@@ -42,6 +43,7 @@ const goToArchive = (categoryName) => {
                 </h2>
             </div>
         </template>
+
 
         <!-- CONTENT -->
         <div class="py-12 bg-gray-100 dark:bg-gray-900 min-h-screen transition">
